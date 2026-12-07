@@ -96,8 +96,9 @@ Key work:
 
 ## 📊 GitHub stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dean6969&show_icons=true&locale=en&layout=compact" alt="dean6969" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dean6969&show_icons=true&locale=en" alt="dean6969" /></p>
+<p align="left">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" height="180" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" height="180" />
+</p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dean6969&" alt="dean6969" /></p>
